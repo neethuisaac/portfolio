@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Title -->
+  <title>Neethu Isaac | Senior PHP / Laravel Developer</title>
+
+  <!-- Meta Description -->
+  <meta 
+    name="description" 
+    content="Senior PHP / Laravel Developer with 8+ years of experience building scalable backend systems, search architecture, and performance-optimized web applications." 
+  />
+
+  <!-- Open Graph (for LinkedIn previews etc.) -->
+  <meta property="og:title" content="Neethu Isaac | Senior PHP / Laravel Developer" />
+  <meta property="og:description" content="Backend systems focused on performance, search architecture, and scalable Laravel applications." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yourdomain.com" />
+  <meta property="og:image" content="https://yourdomain.com/assets/images/preview.png" />
+
+  <!-- Favicon (optional but nice) -->
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" 
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Customization -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            stone: tailwind.colors.stone,
+            emerald: tailwind.colors.emerald,
+            indigo: tailwind.colors.indigo
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+
+<body class="bg-stone-50 pt-20">
+
+  <!-- Header / Navigation -->
+<header class="w-full bg-white border-b border-stone-200">
+  <div class="max-w-6xl mx-auto px-6">
+    <nav class="flex items-center justify-between h-20">
+
+      <!-- Name -->
+      <div>
+        <a href="#hero"
+           class="text-lg font-semibold tracking-wide text-stone-900 hover:text-indigo-800 transition-colors">
+          Neethu Isaac
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center space-x-10 text-sm text-stone-600">
+
+        <a href="#projects"
+           class="hover:text-stone-900 transition-colors">
+          Work
+        </a>
+
+        <a href="#approach"
+           class="hover:text-stone-900 transition-colors">
+          Approach
+        </a>
+
+        <a href="#experience"
+           class="hover:text-stone-900 transition-colors">
+          Experience
+        </a>
+
+        <a href="#contact"
+           class="hover:text-stone-900 transition-colors">
+          Contact
+        </a>
+
+        <!-- Resume Button -->
+        <a href="resume.pdf" target="_blank"
+           class="ml-4 px-4 py-2 border border-stone-300 rounded-md text-stone-800 
+                  hover:border-indigo-800 hover:text-indigo-800 transition-all">
+          Resume
+        </a>
+
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+
+
+  <main>
+
+    <!-- 1. Hero Section -->
+<section id="hero" class="py-28 bg-stone-50">
+  <div class="max-w-4xl mx-auto px-6">
+
+    <p class="text-sm text-stone-600 mb-4 tracking-wide">
+      Senior PHP / Laravel Developer · 8+ Years Experience
+    </p>
+
+    <h1 class="text-4xl md:text-5xl font-serif text-stone-900 leading-tight mb-6">
+      Designing scalable Laravel-based backend systems.
+    </h1>
+
+    <p class="text-stone-600 text-lg leading-relaxed mb-10">
+      I build production-grade web applications focused on search architecture, transaction safety, and performance optimization across high-traffic systems.
+    </p>
+
+    <div class="flex flex-col sm:flex-row gap-6">
+      <a href="#projects"
+         class="px-8 py-3 bg-indigo-800 text-white rounded-md hover:bg-indigo-800 transition">
+        View Selected Work
+      </a>
+
+      <a href="/resume.pdf"
+         class="px-8 py-3 border border-stone-300 text-stone-800 rounded-md hover:border-indigo-800 hover:text-indigo-800 transition">
+        Download Resume
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <!-- 2. Core Capabilities -->
+<section id="capabilities" class="py-24 bg-stone-50 border-t border-stone-200">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Section Title -->
+    <div class="mb-16">
+      <h2 class="text-3xl font-serif text-stone-900 mb-4">
+        Core Capabilities
+      </h2>
+      <p class="text-stone-600 max-w-2xl">
+        Backend engineering strengths developed through building and optimizing production-grade Laravel applications.
+      </p>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid md:grid-cols-3 gap-12">
+
+      <!-- Block 1 -->
+      <div>
+        <h3 class="text-xl font-semibold text-stone-900 mb-4">
+          System Architecture
+        </h3>
+        <ul class="space-y-3 text-stone-600 leading-relaxed">
+          <li>• Modular service-layer design</li>
+          <li>• Clean routing structures</li>
+          <li>• API-first backend thinking</li>
+          <li>• Maintainable application architecture</li>
+        </ul>
+      </div>
+
+      <!-- Block 2 -->
+      <div>
+        <h3 class="text-xl font-semibold text-stone-900 mb-4">
+          Data & Performance Engineering
+        </h3>
+        <ul class="space-y-3 text-stone-600 leading-relaxed">
+          <li>• MySQL indexing strategy</li>
+          <li>• Weighted full-text search</li>
+          <li>• Query optimization under load</li>
+          <li>• Scalable filtering & pagination</li>
+        </ul>
+      </div>
+
+      <!-- Block 3 -->
+      <div>
+        <h3 class="text-xl font-semibold text-stone-900 mb-4">
+          SEO-Aware Backend Design
+        </h3>
+        <ul class="space-y-3 text-stone-600 leading-relaxed">
+          <li>• Canonical routing strategy</li>
+          <li>• Slug normalization systems</li>
+          <li>• Filter-safe URL structures</li>
+          <li>• Multi-language route handling</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="technologies" class="py-24 bg-white border-t border-stone-200">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Section Header -->
+    <div class="mb-16">
+      <h2 class="text-3xl font-serif text-stone-900 mb-4">
+        Core Technologies
+      </h2>
+      <p class="text-stone-600 max-w-2xl">
+        Technologies I’ve worked with extensively across production systems and long-term projects.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-12 text-stone-700">
+
+      <!-- Backend -->
+      <div>
+        <h3 class="text-sm font-semibold tracking-wide text-stone-900 mb-4">
+          Backend
+        </h3>
+        <ul class="space-y-3">
+          <li>PHP (8+ years)</li>
+          <li>Laravel Framework</li>
+          <li>RESTful API Development</li>
+          <li>Modular Application Design</li>
+        </ul>
+      </div>
+
+      <!-- Data -->
+      <div>
+        <h3 class="text-sm font-semibold tracking-wide text-stone-900 mb-4">
+          Data & Persistence
+        </h3>
+        <ul class="space-y-3">
+          <li>MySQL</li>
+          <li>Database Schema Design</li>
+          <li>Indexing & Query Optimization</li>
+          <li>Full-Text Search Implementation</li>
+        </ul>
+      </div>
+
+      <!-- Infrastructure -->
+      <div>
+        <h3 class="text-sm font-semibold tracking-wide text-stone-900 mb-4">
+          Infrastructure & Operations
+        </h3>
+        <ul class="space-y-3">
+          <li>Linux Server Environments</li>
+          <li>Deployment & Release Workflows</li>
+          <li>Queue Workers & Background Jobs</li>
+          <li>Version Control (Git)</li>
+        </ul>
+      </div>
+
+      <!-- Frontend -->
+      <div>
+        <h3 class="text-sm font-semibold tracking-wide text-stone-900 mb-4">
+          Frontend Development
+        </h3>
+        <ul class="space-y-3">
+          <li>Blade Templates</li>
+          <li>JavaScript</li>
+          <li>jQuery</li>
+          <li>CSS</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+    <!-- 3. Selected Work -->
+<section id="projects" class="py-28 bg-white border-t border-stone-200">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Section Header -->
+    <div class="mb-20">
+      <h2 class="text-3xl font-serif text-stone-900 mb-4">
+        Selected Work
+      </h2>
+      <p class="text-stone-600 max-w-2xl">
+        Production systems and backend architectures focused on scalability, performance, and structural clarity.
+      </p>
+    </div>
+
+    <!-- Project 1 -->
+    <article class="py-16 border-t border-stone-200">
+      <div class="grid md:grid-cols-2 gap-16 items-start">
+
+        <!-- LEFT: Description -->
+        <div>
+
+          <h3 class="text-2xl font-semibold text-stone-900 mb-4">
+            Scalable Product Search Architecture
+          </h3>
+
+          <p class="text-stone-600 mb-6 leading-relaxed">
+            Designed and optimized a multi-keyword search system for a high-volume e-commerce platform handling large product catalogs.
+          </p>
+
+          <ul class="space-y-3 text-stone-600 mb-6 leading-relaxed">
+            <li>• Implemented weighted full-text relevance scoring (name > specs > description)</li>
+            <li>• Structured composite indexing for improved query performance</li>
+            <li>• Reduced response latency under production load</li>
+            <li>• Built SEO-safe filtering and canonical routing logic</li>
+          </ul>
+
+          <p class="text-sm text-stone-500">
+            Laravel · PHP · MySQL · Blade · JavaScript
+          </p>
+
+        </div>
+
+        <!-- RIGHT: Screenshot -->
+        <div>
+          <img 
+            src="assets/images/project-search.png" 
+            alt="Product Search Architecture"
+            class="rounded-md border border-stone-200 shadow-sm"
+          >
+        </div>
+
+      </div>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="py-16 border-t border-stone-200">
+      <div class="grid md:grid-cols-2 gap-16 items-start">
+
+        <!-- LEFT -->
+        <div>
+
+          <h3 class="text-2xl font-semibold text-stone-900 mb-4">
+            SEO-Optimized Category Routing System
+          </h3>
+
+          <p class="text-stone-600 mb-6 leading-relaxed">
+            Engineered canonical-first routing architecture to prevent duplicate indexation across dynamic category and filter combinations.
+          </p>
+
+          <ul class="space-y-3 text-stone-600 mb-6 leading-relaxed">
+            <li>• Designed filter-safe URL parameter handling</li>
+            <li>• Implemented slug normalization and reserved route validation</li>
+            <li>• Structured redirect strategies for route consistency</li>
+            <li>• Maintained SEO integrity across scalable category trees</li>
+          </ul>
+
+          <p class="text-sm text-stone-500">
+            Laravel · Route Model Binding · Middleware · SEO Strategy
+          </p>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div>
+          <img 
+            src="assets/images/project-routing.png" 
+            alt="SEO Routing Architecture"
+            class="rounded-md border border-stone-200 shadow-sm"
+          >
+        </div>
+
+      </div>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="py-16 border-t border-stone-200">
+      <div class="grid md:grid-cols-2 gap-16 items-start">
+
+        <!-- LEFT -->
+        <div>
+
+          <h3 class="text-2xl font-semibold text-stone-900 mb-4">
+            Transaction-Safe Backend for Restaurant POS
+          </h3>
+
+          <p class="text-stone-600 mb-6 leading-relaxed">
+            Developed backend architecture supporting order lifecycle management and real-time inventory synchronization.
+          </p>
+
+          <ul class="space-y-3 text-stone-600 mb-6 leading-relaxed">
+            <li>• Implemented concurrency-aware database operations</li>
+            <li>• Structured transaction-safe inventory updates</li>
+            <li>• Designed modular services for order processing</li>
+            <li>• Ensured consistency across concurrent operations</li>
+          </ul>
+
+          <p class="text-sm text-stone-500">
+            Laravel · MySQL · Transaction Management · API Design
+          </p>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div>
+          <img 
+            src="assets/images/project-pos.png" 
+            alt="POS Backend Architecture"
+            class="rounded-md border border-stone-200 shadow-sm"
+          >
+        </div>
+
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+
+    <!-- 4. Engineering Approach -->
+<section id="approach" class="py-32 bg-white border-t border-stone-200">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+
+    <h2 class="text-3xl font-serif text-stone-900 mb-12">
+      Engineering Approach
+    </h2>
+
+    <p class="text-2xl md:text-3xl font-serif text-stone-900 leading-relaxed mb-12">
+      Clarity before cleverness.  
+      Performance before polish.  
+      Longevity before shortcuts.
+    </p>
+
+    <p class="text-stone-600 text-lg leading-relaxed">
+      I design backend systems that remain understandable months — or years — after they’re written.
+      My focus is on structural clarity, measurable performance improvements, and decisions that support long-term scalability.
+      I value thoughtful architecture over quick patches, and predictable systems over fragile complexity.
+    </p>
+
+  </div>
+</section>
+
+
+
+
+    <!-- 5. Selected Technical Challenges -->
+<section id="technical-challenges" class="py-28 bg-stone-50 border-t border-stone-200">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Section Title -->
+    <div class="mb-16">
+      <h2 class="text-3xl font-serif text-stone-900 mb-4">
+        Selected Technical Challenges
+      </h2>
+      <p class="text-stone-600 max-w-2xl">
+        Complex backend problems that required structural thinking, performance awareness, and long-term scalability considerations.
+      </p>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Card 1 -->
+      <div class="bg-white border border-stone-200 rounded-lg p-8 transition hover:shadow-sm">
+        <h3 class="text-xl font-semibold text-stone-900 mb-4">
+          Weighted Full-Text Search Design
+        </h3>
+        <p class="text-stone-600 leading-relaxed">
+          Structured multi-field relevance scoring with controlled weight distribution (name > specs > description) to improve result accuracy without increasing query overhead.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white border border-stone-200 rounded-lg p-8 transition hover:shadow-sm">
+        <h3 class="text-xl font-semibold text-stone-900 mb-4">
+          Canonical Routing Architecture
+        </h3>
+        <p class="text-stone-600 leading-relaxed">
+          Designed filter-safe URL structures that prevent duplicate indexation and maintain SEO integrity across dynamic category pages.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white border border-stone-200 rounded-lg p-8 transition hover:shadow-sm">
+        <h3 class="text-xl font-semibold text-stone-900 mb-4">
+          Query Performance Optimization
+        </h3>
+        <p class="text-stone-600 leading-relaxed">
+          Audited and restructured inefficient joins and indexing strategies to improve response consistency under production traffic.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white border border-stone-200 rounded-lg p-8 transition hover:shadow-sm">
+        <h3 class="text-xl font-semibold text-stone-900 mb-4">
+          Transaction-Safe POS Backend Design
+        </h3>
+        <p class="text-stone-600 leading-relaxed">
+          Implemented concurrency-aware database operations to ensure reliable order processing and inventory synchronization in real-time environments.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+    <!-- 6. Experience Snapshot -->
+<section id="experience" class="py-28 bg-white border-t border-stone-200">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Section Title -->
+    <div class="mb-16">
+      <h2 class="text-3xl font-serif text-stone-900 mb-4">
+        Experience
+      </h2>
+      <p class="text-stone-600 max-w-2xl">
+        8+ years of backend engineering experience focused on scalable Laravel applications, search systems, and performance optimization.
+      </p>
+    </div>
+
+    <!-- Role Block 1 -->
+    <div class="py-12 border-t border-stone-200">
+      <div class="grid md:grid-cols-3 gap-12">
+
+        <!-- Left Column (Meta) -->
+        <div>
+          <h3 class="text-lg font-semibold text-stone-900">
+            Senior PHP / Laravel Developer
+          </h3>
+          <p class="text-stone-600 mt-2">
+            Private Company · 20XX — Present
+          </p>
+        </div>
+
+        <!-- Right Column (Details) -->
+        <div class="md:col-span-2">
+          <ul class="space-y-3 text-stone-600 leading-relaxed">
+            <li>• Contributed to backend architecture for production e-commerce platforms</li>
+            <li>• Designed scalable search and filtering systems</li>
+            <li>• Implemented canonical routing and SEO-safe structures</li>
+            <li>• Optimized database indexing and query performance</li>
+            <li>• Maintained production stability under growing traffic demands</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Role Block 2 -->
+    <div class="py-12 border-t border-stone-200">
+      <div class="grid md:grid-cols-3 gap-12">
+
+        <div>
+          <h3 class="text-lg font-semibold text-stone-900">
+            PHP Developer
+          </h3>
+          <p class="text-stone-600 mt-2">
+            Previous Organization · 20XX — 20XX
+          </p>
+        </div>
+
+        <div class="md:col-span-2">
+          <ul class="space-y-3 text-stone-600 leading-relaxed">
+            <li>• Built and maintained Laravel-based backend systems</li>
+            <li>• Developed RESTful APIs for frontend integrations</li>
+            <li>• Improved application performance and stability</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <!-- 7. Contact -->
+<section id="contact" class="py-32 bg-indigo-800 border-t border-indigo-700">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT: Photo -->
+      <div class="flex justify-center md:justify-start">
+        <img 
+          src="assets/images/profile.png"
+          alt="Neethu Isaac"
+          class="w-64 h-64 object-cover rounded-md border border-indigo-700 shadow-sm"
+        >
+      </div>
+
+      <!-- RIGHT: Contact Content -->
+      <div>
+
+        <h2 class="text-3xl font-serif text-white mb-6">
+          Let’s Connect
+        </h2>
+
+        <p class="text-indigo-100 text-lg leading-relaxed mb-8">
+          I’m open to technically challenging backend roles and product-focused engineering teams where thoughtful architecture and performance truly matter.
+        </p>
+
+        <p class="text-indigo-100 text-lg leading-relaxed mb-8">
+          Email: neethuisaac@gmail.com
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-6">
+
+          <!-- Primary Button -->
+          <a href="mailto:your@email.com"
+             class="px-8 py-3 bg-white text-indigo-800 rounded-md hover:bg-indigo-100 transition">
+            Email Me
+          </a>
+
+          <!-- Secondary Links -->
+          <a href="https://linkedin.com/in/yourprofile"
+             class="text-indigo-200 hover:text-white transition">
+            LinkedIn →
+          </a>
+
+          <a href="https://github.com/yourprofile"
+             class="text-indigo-200 hover:text-white transition">
+            GitHub →
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+  </main>
+
+
+  <!-- Footer -->
+<footer class="py-10 bg-white border-t border-stone-200">
+  <div class="max-w-6xl mx-auto px-6 text-center text-sm text-stone-500">
+    © 2026 Neethu Isaac · Senior PHP / Laravel Developer
+  </div>
+</footer>
+
+
+  <!-- JS -->
+</body>
+</html>
